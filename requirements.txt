@@ -1,0 +1,6 @@
+django==6.0.3
+djangorestframework
+django-cors-headers
+django-extensions
+openai-whisper
+deep-translator

@@ -1,0 +1,7 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('test/', views.test_endpoint, name='test_endpoint'),
+    path('process-audio/', views.process_audio, name='process_audio'),  # New endpoint
+]
